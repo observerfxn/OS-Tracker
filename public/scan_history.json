@@ -2,13 +2,6 @@
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "night-frogs-nft",
-    "type": "minted",
-    "from": 0,
-    "value": 293
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "night-frogs-nft",
     "type": "price",
     "from": null,
     "value": 0.0
@@ -32291,5 +32284,12 @@
     "type": "minted",
     "from": 3283,
     "value": 3293
+  },
+  {
+    "at": "2026-11-28T17:48:26.133691+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3293,
+    "value": 3305
   }
 ]
