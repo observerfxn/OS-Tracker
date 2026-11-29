@@ -1,18 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "rektobear-pre-reveal",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "bluefrens-pepe",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "night-frogs-546940885",
     "type": "minted",
     "from": 10,
@@ -32293,5 +32281,19 @@
     "type": "minted",
     "from": 3306,
     "value": 3307
+  },
+  {
+    "at": "2026-11-29T21:27:21.636295+00:00",
+    "slug": "rht2",
+    "type": "minted",
+    "from": 39547,
+    "value": 40797
+  },
+  {
+    "at": "2026-11-29T21:27:21.636295+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3307,
+    "value": 3310
   }
 ]
