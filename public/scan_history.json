@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "hood-monarchs",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "rektobear-pre-reveal",
     "type": "discovered",
     "value": "LIVE"
@@ -32292,5 +32286,12 @@
     "type": "minted",
     "from": 3305,
     "value": 3306
+  },
+  {
+    "at": "2026-11-29T13:18:46.140038+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3306,
+    "value": 3307
   }
 ]
