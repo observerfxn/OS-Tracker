@@ -1,33 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "monitrons",
-    "type": "status",
-    "from": "UPCOMING",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "monitrons",
-    "type": "minted",
-    "from": 0,
-    "value": 356
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "monitrons",
-    "type": "price",
-    "from": null,
-    "value": 0.0
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "computersrh-nft",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "moodpig",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32296,5 +32269,33 @@
     "type": "minted",
     "from": 3310,
     "value": 3311
+  },
+  {
+    "at": "2026-12-01T22:35:30.045308+00:00",
+    "slug": "black-squarerh",
+    "type": "minted",
+    "from": 934,
+    "value": 4301
+  },
+  {
+    "at": "2026-12-01T22:35:30.045308+00:00",
+    "slug": "sixss",
+    "type": "minted",
+    "from": 1148,
+    "value": 1925
+  },
+  {
+    "at": "2026-12-01T22:35:30.045308+00:00",
+    "slug": "stash-hood-26840870",
+    "type": "minted",
+    "from": 1453,
+    "value": 1454
+  },
+  {
+    "at": "2026-12-01T22:35:30.045308+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3311,
+    "value": 3312
   }
 ]
