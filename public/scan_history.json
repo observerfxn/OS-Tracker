@@ -1,19 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "night-frogs-546940885",
-    "type": "price",
-    "from": 0.0,
-    "value": 0.0055
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "ccffoopunk",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "monitrons",
     "type": "status",
     "from": "UPCOMING",
@@ -32295,5 +32282,19 @@
     "type": "minted",
     "from": 40797,
     "value": 41909
+  },
+  {
+    "at": "2026-12-01T04:13:00.503783+00:00",
+    "slug": "rht2",
+    "type": "minted",
+    "from": 41909,
+    "value": 45191
+  },
+  {
+    "at": "2026-12-01T04:13:00.503783+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3310,
+    "value": 3311
   }
 ]
