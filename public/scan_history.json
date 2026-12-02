@@ -1,18 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "moodpig",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "robinfrens-art",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "lpcg",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32297,5 +32285,19 @@
     "type": "minted",
     "from": 3311,
     "value": 3312
+  },
+  {
+    "at": "2026-12-02T17:50:29.933697+00:00",
+    "slug": "black-squarerh",
+    "type": "minted",
+    "from": 4301,
+    "value": 4311
+  },
+  {
+    "at": "2026-12-02T17:50:29.933697+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3312,
+    "value": 3313
   }
 ]
