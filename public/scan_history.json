@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "lpcg",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "wasteland-art",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32299,5 +32293,12 @@
     "type": "minted",
     "from": 3312,
     "value": 3313
+  },
+  {
+    "at": "2026-12-03T19:29:40.568356+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3313,
+    "value": 3315
   }
 ]
