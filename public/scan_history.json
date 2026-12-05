@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "facetsart",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "gta6-fan-collection",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32301,5 +32295,12 @@
     "type": "minted",
     "from": 3315,
     "value": 3317
+  },
+  {
+    "at": "2026-12-05T01:46:28.150908+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3317,
+    "value": 3319
   }
 ]
