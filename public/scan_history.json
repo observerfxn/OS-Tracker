@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T13:36:10.066646+00:00",
-    "slug": "gta6-fan-collection",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T13:36:10.066646+00:00",
     "slug": "portable-slop-drive",
     "type": "discovered",
     "value": "ENDED"
@@ -32302,5 +32296,12 @@
     "type": "minted",
     "from": 3317,
     "value": 3319
+  },
+  {
+    "at": "2026-12-06T17:03:52.937107+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3319,
+    "value": 3320
   }
 ]
