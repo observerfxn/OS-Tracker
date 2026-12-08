@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "t3-play-240291092",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "magic-tickets-genesis",
     "type": "discovered",
     "value": "LIVE"
@@ -32304,5 +32298,12 @@
     "type": "minted",
     "from": 3320,
     "value": 3322
+  },
+  {
+    "at": "2026-12-08T16:38:24.827120+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3322,
+    "value": 3323
   }
 ]
