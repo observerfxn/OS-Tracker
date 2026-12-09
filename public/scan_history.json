@@ -1,13 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "jadebound-523220125",
-    "type": "price",
-    "from": 0.0,
-    "value": 0.0025
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "bluefrens-nft",
     "type": "minted",
     "from": 98,
@@ -32306,5 +32299,12 @@
     "type": "minted",
     "from": 3323,
     "value": 3324
+  },
+  {
+    "at": "2026-12-09T14:46:28.783786+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3324,
+    "value": 3337
   }
 ]
