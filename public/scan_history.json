@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "magic-tickets-genesis",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "jadebound-523220125",
     "type": "price",
     "from": 0.0,
@@ -32305,5 +32299,12 @@
     "type": "minted",
     "from": 3322,
     "value": 3323
+  },
+  {
+    "at": "2026-12-09T02:07:57.653699+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3323,
+    "value": 3324
   }
 ]
