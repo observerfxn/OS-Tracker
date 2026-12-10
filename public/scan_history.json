@@ -1,13 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "bluefrens-nft",
-    "type": "price",
-    "from": 0.0,
-    "value": 0.0006
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "aetheryn-egg-v3-250762235",
     "type": "discovered",
     "value": "LIVE"
@@ -32306,5 +32299,12 @@
     "type": "minted",
     "from": 3337,
     "value": 3346
+  },
+  {
+    "at": "2026-12-10T20:56:22.740005+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3346,
+    "value": 3351
   }
 ]
