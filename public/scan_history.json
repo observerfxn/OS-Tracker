@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "aetheryn-egg-v3-250762235",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "unknowns_rh",
     "type": "discovered",
     "value": "LIVE"
@@ -32306,5 +32300,12 @@
     "type": "minted",
     "from": 3346,
     "value": 3351
+  },
+  {
+    "at": "2026-12-11T10:53:38.835017+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3351,
+    "value": 3366
   }
 ]
