@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "unknowns_rh",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "0x502c2f1ca9caf74e0d64f438d306b6c1ee55f05b",
     "type": "discovered",
     "value": "LIVE"
@@ -32307,5 +32301,12 @@
     "type": "minted",
     "from": 3351,
     "value": 3366
+  },
+  {
+    "at": "2026-12-12T04:09:21.099144+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3366,
+    "value": 3377
   }
 ]
