@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "credl",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "justsk00l",
     "type": "minted",
     "from": 2506,
@@ -32309,5 +32303,12 @@
     "type": "minted",
     "from": 3377,
     "value": 3378
+  },
+  {
+    "at": "2026-12-13T08:10:57.194524+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3378,
+    "value": 3402
   }
 ]
