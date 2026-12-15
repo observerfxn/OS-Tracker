@@ -2,13 +2,6 @@
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "rektobear-pre-reveal",
-    "type": "minted",
-    "from": 43,
-    "value": 73
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "rektobear-pre-reveal",
     "type": "price",
     "from": 0.0,
     "value": 0.0009
@@ -32311,5 +32304,12 @@
     "type": "minted",
     "from": 3559,
     "value": 3581
+  },
+  {
+    "at": "2026-12-15T08:37:01.343449+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3581,
+    "value": 3647
   }
 ]
