@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "celestial-genesis-465292340",
-    "type": "discovered",
-    "value": "UPCOMING"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "lilkoalla",
     "type": "discovered",
     "value": "UPCOMING"
@@ -32312,5 +32306,12 @@
     "type": "price",
     "from": 2.1e-05,
     "value": null
+  },
+  {
+    "at": "2026-12-16T15:20:41.493283+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3652,
+    "value": 3653
   }
 ]
