@@ -1,18 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "lilkoalla",
-    "type": "discovered",
-    "value": "UPCOMING"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "rarebrims",
-    "type": "discovered",
-    "value": "UPCOMING"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "the-crayons",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32313,5 +32301,19 @@
     "type": "minted",
     "from": 3652,
     "value": 3653
+  },
+  {
+    "at": "2026-12-16T22:45:51.836163+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3653,
+    "value": 3665
+  },
+  {
+    "at": "2026-12-16T22:45:51.836163+00:00",
+    "slug": "chinese-hood",
+    "type": "minted",
+    "from": 1084,
+    "value": 1085
   }
 ]
