@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "hoodminers-rh",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "midnightpuppets",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32316,5 +32310,12 @@
     "type": "minted",
     "from": 3665,
     "value": 3676
+  },
+  {
+    "at": "2026-12-17T09:42:36.220809+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3676,
+    "value": 3681
   }
 ]
