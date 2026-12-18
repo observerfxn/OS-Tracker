@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "primal-apes-robinhood",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "pricedout",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32318,5 +32312,12 @@
     "type": "minted",
     "from": 4311,
     "value": 4359
+  },
+  {
+    "at": "2026-12-18T21:07:45.405866+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3681,
+    "value": 3682
   }
 ]
