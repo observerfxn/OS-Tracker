@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T14:02:44.392505+00:00",
-    "slug": "pricedout",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T14:02:44.392505+00:00",
     "slug": "rektobear",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32319,5 +32313,12 @@
     "type": "minted",
     "from": 3681,
     "value": 3682
+  },
+  {
+    "at": "2026-12-19T05:43:40.689243+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3682,
+    "value": 3683
   }
 ]
