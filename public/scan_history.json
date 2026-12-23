@@ -1,26 +1,6 @@
 [
   {
     "at": "2026-10-17T15:01:33.300970+00:00",
-    "slug": "0xe5fb5dc030d50c5c61d96f601c87f5640d25dc2b",
-    "type": "price",
-    "from": 0.0,
-    "value": 0.0005
-  },
-  {
-    "at": "2026-10-17T15:01:33.300970+00:00",
-    "slug": "oshi-labs-rh",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T15:01:33.300970+00:00",
-    "slug": "slippy-gang",
-    "type": "minted",
-    "from": 125,
-    "value": 145
-  },
-  {
-    "at": "2026-10-17T15:01:33.300970+00:00",
     "slug": "slippy-gang",
     "type": "price",
     "from": 0.0,
@@ -32314,5 +32294,26 @@
     "type": "minted",
     "from": 360,
     "value": 363
+  },
+  {
+    "at": "2026-12-23T20:54:48.960877+00:00",
+    "slug": "hazro-test2",
+    "type": "minted",
+    "from": 32628,
+    "value": 33449
+  },
+  {
+    "at": "2026-12-23T20:54:48.960877+00:00",
+    "slug": "merrygoatmas",
+    "type": "minted",
+    "from": 343,
+    "value": 347
+  },
+  {
+    "at": "2026-12-23T20:54:48.960877+00:00",
+    "slug": "merrygoatmas",
+    "type": "price",
+    "from": 0.0,
+    "value": 0.00069
   }
 ]
