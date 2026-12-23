@@ -1,36 +1,5 @@
 [
   {
-    "at": "2026-10-17T14:35:18.351888+00:00",
-    "slug": "rare-friends-genesis",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T14:35:18.351888+00:00",
-    "slug": "gta6-fan-collection",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T15:01:33.300970+00:00",
-    "slug": "staked-synergy-seed-hood",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T15:01:33.300970+00:00",
-    "slug": "zumi-shoes-genesis",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T15:01:33.300970+00:00",
-    "slug": "0xe5fb5dc030d50c5c61d96f601c87f5640d25dc2b",
-    "type": "minted",
-    "from": 10,
-    "value": 162
-  },
-  {
     "at": "2026-10-17T15:01:33.300970+00:00",
     "slug": "0xe5fb5dc030d50c5c61d96f601c87f5640d25dc2b",
     "type": "price",
@@ -32310,5 +32279,40 @@
     "type": "minted",
     "from": 358,
     "value": 360
+  },
+  {
+    "at": "2026-12-23T15:45:53.581389+00:00",
+    "slug": "hazro-test2",
+    "type": "minted",
+    "from": 21694,
+    "value": 32628
+  },
+  {
+    "at": "2026-12-23T15:45:53.581389+00:00",
+    "slug": "max-469527562",
+    "type": "minted",
+    "from": 237,
+    "value": 246
+  },
+  {
+    "at": "2026-12-23T15:45:53.581389+00:00",
+    "slug": "merrygoatmas",
+    "type": "minted",
+    "from": 262,
+    "value": 343
+  },
+  {
+    "at": "2026-12-23T15:45:53.581389+00:00",
+    "slug": "gobz-hood",
+    "type": "minted",
+    "from": 919,
+    "value": 921
+  },
+  {
+    "at": "2026-12-23T15:45:53.581389+00:00",
+    "slug": "gravebound-the-first-descent",
+    "type": "minted",
+    "from": 360,
+    "value": 363
   }
 ]
