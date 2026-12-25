@@ -1,50 +1,6 @@
 [
   {
     "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "zany-apes",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "bearoobin",
-    "type": "minted",
-    "from": 1,
-    "value": 147
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "bearoobin",
-    "type": "price",
-    "from": 0.0,
-    "value": 0.0001
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "jigglettes-nft",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "frosties-227167563",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "payphones-3",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "rhalien",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
     "slug": "odd-syndicate-hood",
     "type": "discovered",
     "value": "UPCOMING"
@@ -32318,5 +32274,54 @@
     "type": "minted",
     "from": 373,
     "value": 391
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3684,
+    "value": 3689
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "grim-hoodie-club",
+    "type": "minted",
+    "from": 1027,
+    "value": 1039
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "dust-bunnies-",
+    "type": "minted",
+    "from": 1676,
+    "value": 1677
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "meerkat-rh",
+    "type": "minted",
+    "from": 706,
+    "value": 708
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "bones-of-the-wild",
+    "type": "minted",
+    "from": 4578,
+    "value": 4625
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "bloom-land",
+    "type": "minted",
+    "from": 391,
+    "value": 517
+  },
+  {
+    "at": "2026-12-25T07:42:10.962943+00:00",
+    "slug": "bloom-land",
+    "type": "price",
+    "from": 0.037,
+    "value": 0.054
   }
 ]
