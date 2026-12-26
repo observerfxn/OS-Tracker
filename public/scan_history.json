@@ -1,18 +1,6 @@
 [
   {
     "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "vampsonchain",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "zombegotchi",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
     "slug": "computersrh-nft",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32333,5 +32321,19 @@
     "type": "minted",
     "from": 374,
     "value": 375
+  },
+  {
+    "at": "2026-12-26T06:39:23.427268+00:00",
+    "slug": "grim-hoodie-club",
+    "type": "minted",
+    "from": 1060,
+    "value": 1122
+  },
+  {
+    "at": "2026-12-26T06:39:23.427268+00:00",
+    "slug": "dust-bunnies-",
+    "type": "minted",
+    "from": 1679,
+    "value": 1687
   }
 ]
