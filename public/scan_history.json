@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "computersrh-nft",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
     "slug": "whalestreet",
     "type": "discovered",
     "value": "SOLD_OUT"
@@ -32335,5 +32329,12 @@
     "type": "minted",
     "from": 1679,
     "value": 1687
+  },
+  {
+    "at": "2026-12-26T13:43:35.147448+00:00",
+    "slug": "ccff00-circle",
+    "type": "minted",
+    "from": 3689,
+    "value": 3692
   }
 ]
