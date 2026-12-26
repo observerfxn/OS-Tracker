@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "whalestreet",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T16:36:50.938290+00:00",
-    "slug": "gta6-fan-collection",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
     "at": "2026-10-17T17:03:06.928465+00:00",
     "slug": "hey-ccff00",
     "type": "minted",
@@ -32336,5 +32324,19 @@
     "type": "minted",
     "from": 3689,
     "value": 3692
+  },
+  {
+    "at": "2026-12-26T18:24:31.575757+00:00",
+    "slug": "grim-hoodie-club",
+    "type": "minted",
+    "from": 1122,
+    "value": 1187
+  },
+  {
+    "at": "2026-12-26T18:24:31.575757+00:00",
+    "slug": "dogers-rh",
+    "type": "minted",
+    "from": 1021,
+    "value": 1075
   }
 ]
