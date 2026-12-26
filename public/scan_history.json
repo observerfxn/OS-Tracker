@@ -1,27 +1,6 @@
 [
   {
     "at": "2026-10-17T17:03:06.928465+00:00",
-    "slug": "hey-ccff00",
-    "type": "minted",
-    "from": 1571,
-    "value": 1579
-  },
-  {
-    "at": "2026-10-17T17:03:06.928465+00:00",
-    "slug": "0x064e1748bfcfbe47243530aa17a04f857fe9efa7",
-    "type": "status",
-    "from": "UPCOMING",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T17:03:06.928465+00:00",
-    "slug": "0x064e1748bfcfbe47243530aa17a04f857fe9efa7",
-    "type": "price",
-    "from": null,
-    "value": 0.0
-  },
-  {
-    "at": "2026-10-17T17:03:06.928465+00:00",
     "slug": "odd-syndicate-hood",
     "type": "status",
     "from": "UPCOMING",
@@ -32338,5 +32317,26 @@
     "type": "minted",
     "from": 1021,
     "value": 1075
+  },
+  {
+    "at": "2026-12-26T22:25:34.095922+00:00",
+    "slug": "grim-hoodie-club",
+    "type": "minted",
+    "from": 1187,
+    "value": 1220
+  },
+  {
+    "at": "2026-12-26T22:25:34.095922+00:00",
+    "slug": "meerkat-rh",
+    "type": "minted",
+    "from": 708,
+    "value": 709
+  },
+  {
+    "at": "2026-12-26T22:25:34.095922+00:00",
+    "slug": "dogers-rh",
+    "type": "minted",
+    "from": 1075,
+    "value": 1077
   }
 ]
