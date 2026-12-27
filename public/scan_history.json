@@ -2,20 +2,6 @@
   {
     "at": "2026-10-17T17:03:06.928465+00:00",
     "slug": "odd-syndicate-hood",
-    "type": "status",
-    "from": "UPCOMING",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T17:03:06.928465+00:00",
-    "slug": "odd-syndicate-hood",
-    "type": "minted",
-    "from": 0,
-    "value": 670
-  },
-  {
-    "at": "2026-10-17T17:03:06.928465+00:00",
-    "slug": "odd-syndicate-hood",
     "type": "price",
     "from": null,
     "value": 0.0005
@@ -32338,5 +32324,19 @@
     "type": "minted",
     "from": 1075,
     "value": 1077
+  },
+  {
+    "at": "2026-12-27T01:54:35.615315+00:00",
+    "slug": "black-squarerh",
+    "type": "minted",
+    "from": 4359,
+    "value": 4532
+  },
+  {
+    "at": "2026-12-27T01:54:35.615315+00:00",
+    "slug": "dogers-rh",
+    "type": "minted",
+    "from": 1077,
+    "value": 1078
   }
 ]
