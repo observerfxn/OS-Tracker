@@ -1,18 +1,6 @@
 [
   {
     "at": "2026-10-17T17:34:26.675151+00:00",
-    "slug": "thecardwall-nft-696191019",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T17:34:26.675151+00:00",
-    "slug": "rare-codex-friends",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T17:34:26.675151+00:00",
     "slug": "yield-field-deeds-pass",
     "type": "discovered",
     "value": "LIVE"
@@ -32329,5 +32317,19 @@
     "slug": "zero-to-hero-academy",
     "type": "discovered",
     "value": "ENDED"
+  },
+  {
+    "at": "2026-12-27T20:00:17.812469+00:00",
+    "slug": "grim-hoodie-club",
+    "type": "minted",
+    "from": 1220,
+    "value": 1225
+  },
+  {
+    "at": "2026-12-27T20:00:17.812469+00:00",
+    "slug": "mortal-pels-578560481",
+    "type": "minted",
+    "from": 360,
+    "value": 792
   }
 ]
