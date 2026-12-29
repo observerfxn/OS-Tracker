@@ -1,12 +1,6 @@
 [
   {
     "at": "2026-10-17T17:34:26.675151+00:00",
-    "slug": "yield-field-deeds-pass",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T17:34:26.675151+00:00",
     "slug": "priced-out-452166327",
     "type": "discovered",
     "value": "LIVE"
@@ -32331,5 +32325,12 @@
     "type": "minted",
     "from": 360,
     "value": 792
+  },
+  {
+    "at": "2026-12-29T00:47:43.734858+00:00",
+    "slug": "gravebound-the-first-descent",
+    "type": "minted",
+    "from": 375,
+    "value": 409
   }
 ]
