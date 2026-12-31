@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:34:50.556354+00:00",
+  "last_updated": "2026-12-31T03:52:48.273423+00:00",
   "scan_mode": "quick",
   "collections": [
     {
@@ -28,7 +28,7 @@
           "startTime": "2026-10-17T15:28:38.000Z",
           "endTime": "2027-07-04T15:38:38.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -67,7 +67,7 @@
           "startTime": "2026-10-08T18:20:00.000Z",
           "endTime": "2027-10-08T18:20:00.000Z",
           "isFree": false,
-          "priceUsd": 0.38,
+          "priceUsd": 0.394,
           "priceToken": 0.00024,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -390,7 +390,7 @@
           "startTime": "2026-10-02T12:55:00.000Z",
           "endTime": "2026-12-31T13:00:00.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -429,7 +429,7 @@
           "startTime": "2026-10-15T12:50:11.000Z",
           "endTime": "2027-01-23T12:50:11.000Z",
           "isFree": false,
-          "priceUsd": 3.163,
+          "priceUsd": 3.286,
           "priceToken": 0.002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10
@@ -468,7 +468,7 @@
           "startTime": "2026-10-02T05:59:54.000Z",
           "endTime": "2026-12-31T05:59:54.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -507,7 +507,7 @@
           "startTime": "2026-10-02T11:14:21.000Z",
           "endTime": "2027-01-10T11:14:21.000Z",
           "isFree": false,
-          "priceUsd": 0.395,
+          "priceUsd": 0.411,
           "priceToken": 0.00025,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -546,7 +546,7 @@
           "startTime": "2026-09-28T10:30:46.000Z",
           "endTime": "2027-09-28T10:30:46.000Z",
           "isFree": false,
-          "priceUsd": 6.035,
+          "priceUsd": 6.27,
           "priceToken": 0.00381625641274187,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -585,7 +585,7 @@
           "startTime": "2026-09-28T10:30:46.000Z",
           "endTime": "2027-09-28T10:30:46.000Z",
           "isFree": false,
-          "priceUsd": 3.018,
+          "priceUsd": 3.135,
           "priceToken": 0.001908128206370935,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -624,7 +624,7 @@
           "startTime": "2026-10-02T07:27:40.000Z",
           "endTime": "2026-12-31T07:28:40.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -636,6 +636,45 @@
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": true
+    },
+    {
+      "slug": "vibe-206951190",
+      "name": "Vibe",
+      "description": "",
+      "imageUrl": "https://i2c.seadn.io/collection/vibe-206951190/image_type_logo/d8cc8594f136523a2f36f93a0343ab/b5d8cc8594f136523a2f36f93a0343ab.jpeg",
+      "openseaUrl": "https://opensea.io/collection/vibe-206951190/overview",
+      "contractAddress": "0xd702224169d65d1b97b385fe90b4de0a353280dd",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0xd702224169d65d1b97b385fe90b4de0a353280dd",
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "LIVE",
+      "isSoldOut": false,
+      "itemsMinted": 10,
+      "maxSupply": 10000,
+      "remainingSupply": 9990,
+      "mintPercent": 0.1,
+      "hasFree": false,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Public stage",
+          "status": "LIVE",
+          "startTime": "2026-09-20T09:34:11.000Z",
+          "endTime": "2027-08-26T09:39:11.000Z",
+          "isFree": false,
+          "priceUsd": 0.822,
+          "priceToken": 0.0005,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 15
+        }
+      ],
+      "twitterUsername": null,
+      "discordUrl": null,
+      "externalUrl": null,
+      "telegramUrl": null,
+      "isVerified": false,
+      "hasSocial": false
     },
     {
       "slug": "zechfrogs",
@@ -663,7 +702,7 @@
           "startTime": "2026-09-20T09:30:01.000Z",
           "endTime": "2027-08-26T09:35:01.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.821,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 15
@@ -702,46 +741,7 @@
           "startTime": "2026-09-20T09:25:43.000Z",
           "endTime": "2027-08-26T09:30:43.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
-          "priceToken": 0.0005,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 15
-        }
-      ],
-      "twitterUsername": null,
-      "discordUrl": null,
-      "externalUrl": null,
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": false
-    },
-    {
-      "slug": "vibe-206951190",
-      "name": "Vibe",
-      "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/vibe-206951190/image_type_logo/d8cc8594f136523a2f36f93a0343ab/b5d8cc8594f136523a2f36f93a0343ab.jpeg",
-      "openseaUrl": "https://opensea.io/collection/vibe-206951190/overview",
-      "contractAddress": "0xd702224169d65d1b97b385fe90b4de0a353280dd",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0xd702224169d65d1b97b385fe90b4de0a353280dd",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 10,
-      "maxSupply": 10000,
-      "remainingSupply": 9990,
-      "mintPercent": 0.1,
-      "hasFree": false,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Public stage",
-          "status": "LIVE",
-          "startTime": "2026-09-20T09:34:11.000Z",
-          "endTime": "2027-08-26T09:39:11.000Z",
-          "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.821,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 15
@@ -780,7 +780,7 @@
           "startTime": "2026-10-03T07:21:50.000Z",
           "endTime": "2027-07-29T07:31:50.000Z",
           "isFree": false,
-          "priceUsd": 3.48,
+          "priceUsd": 3.615,
           "priceToken": 0.0022,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -819,7 +819,7 @@
           "startTime": "2026-09-28T10:30:46.000Z",
           "endTime": "2027-09-28T10:30:46.000Z",
           "isFree": false,
-          "priceUsd": 0.604,
+          "priceUsd": 0.627,
           "priceToken": 0.000381625641274187,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -858,7 +858,7 @@
           "startTime": "2026-10-02T11:26:13.000Z",
           "endTime": "2027-01-10T11:26:13.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 9
@@ -867,45 +867,6 @@
       "twitterUsername": null,
       "discordUrl": null,
       "externalUrl": "https://www.flappyhood.website/",
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": true
-    },
-    {
-      "slug": "nexus-rh-mining",
-      "name": "Nexus RH Mining",
-      "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/nexus-rh-mining/image_type_logo/62f1f839f185540cad99fd86c0d9f6/fd62f1f839f185540cad99fd86c0d9f6.jpeg",
-      "openseaUrl": "https://opensea.io/collection/nexus-rh-mining/overview",
-      "contractAddress": "0x6e55aff562610eb612b97a548ce3be742ac04fd5",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x6e55aff562610eb612b97a548ce3be742ac04fd5",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 58,
-      "maxSupply": 9999,
-      "remainingSupply": 9941,
-      "mintPercent": 0.6,
-      "hasFree": false,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Public stage",
-          "status": "LIVE",
-          "startTime": "2026-09-20T14:53:17.000Z",
-          "endTime": "2027-08-19T14:58:17.000Z",
-          "isFree": false,
-          "priceUsd": 0.237,
-          "priceToken": 0.00015,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 333
-        }
-      ],
-      "twitterUsername": null,
-      "discordUrl": null,
-      "externalUrl": "https://nexusmining.lol/",
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": true
@@ -936,7 +897,7 @@
           "startTime": "2026-10-05T05:00:23.000Z",
           "endTime": "2027-01-03T05:05:23.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -945,6 +906,45 @@
       "twitterUsername": null,
       "discordUrl": null,
       "externalUrl": "https://nearratz.fun/",
+      "telegramUrl": null,
+      "isVerified": false,
+      "hasSocial": true
+    },
+    {
+      "slug": "nexus-rh-mining",
+      "name": "Nexus RH Mining",
+      "description": "",
+      "imageUrl": "https://i2c.seadn.io/collection/nexus-rh-mining/image_type_logo/62f1f839f185540cad99fd86c0d9f6/fd62f1f839f185540cad99fd86c0d9f6.jpeg",
+      "openseaUrl": "https://opensea.io/collection/nexus-rh-mining/overview",
+      "contractAddress": "0x6e55aff562610eb612b97a548ce3be742ac04fd5",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x6e55aff562610eb612b97a548ce3be742ac04fd5",
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "LIVE",
+      "isSoldOut": false,
+      "itemsMinted": 58,
+      "maxSupply": 9999,
+      "remainingSupply": 9941,
+      "mintPercent": 0.6,
+      "hasFree": false,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Public stage",
+          "status": "LIVE",
+          "startTime": "2026-09-20T14:53:17.000Z",
+          "endTime": "2027-08-19T14:58:17.000Z",
+          "isFree": false,
+          "priceUsd": 0.246,
+          "priceToken": 0.00015,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 333
+        }
+      ],
+      "twitterUsername": null,
+      "discordUrl": null,
+      "externalUrl": "https://nexusmining.lol/",
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": true
@@ -975,7 +975,7 @@
           "startTime": "2026-10-02T06:19:59.000Z",
           "endTime": "2026-12-31T06:19:59.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.821,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -1014,7 +1014,7 @@
           "startTime": "2026-10-02T06:13:59.000Z",
           "endTime": "2026-12-31T06:13:59.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -1064,7 +1064,7 @@
           "startTime": "2026-10-01T11:23:00.000Z",
           "endTime": "2027-10-01T11:23:00.000Z",
           "isFree": false,
-          "priceUsd": 0.079,
+          "priceUsd": 0.082,
           "priceToken": 5e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -1103,7 +1103,7 @@
           "startTime": "2026-10-02T07:16:26.000Z",
           "endTime": "2026-12-31T07:17:26.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1142,7 +1142,7 @@
           "startTime": "2026-10-02T15:32:21.000Z",
           "endTime": "2026-12-31T15:34:21.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1181,7 +1181,7 @@
           "startTime": "2026-10-02T07:53:50.000Z",
           "endTime": "2026-12-31T07:55:50.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1220,7 +1220,7 @@
           "startTime": "2026-10-02T15:37:29.000Z",
           "endTime": "2026-12-31T15:39:29.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1259,7 +1259,7 @@
           "startTime": "2026-09-30T11:52:06.000Z",
           "endTime": "2027-08-29T11:57:06.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 38
@@ -1298,7 +1298,7 @@
           "startTime": "2026-10-08T19:00:00.000Z",
           "endTime": "2027-01-16T20:00:00.000Z",
           "isFree": false,
-          "priceUsd": 0.095,
+          "priceUsd": 0.099,
           "priceToken": 6e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -1337,7 +1337,7 @@
           "startTime": "2026-10-02T07:40:28.000Z",
           "endTime": "2026-12-31T07:42:28.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1376,7 +1376,7 @@
           "startTime": "2026-09-28T11:46:29.000Z",
           "endTime": "2027-09-28T11:46:29.000Z",
           "isFree": false,
-          "priceUsd": 0.317,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -1415,7 +1415,7 @@
           "startTime": "2026-10-02T07:08:52.000Z",
           "endTime": "2026-12-31T07:09:52.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1454,7 +1454,7 @@
           "startTime": "2026-08-27T03:37:43.000Z",
           "endTime": "2026-08-27T03:40:43.000Z",
           "isFree": false,
-          "priceUsd": 1.581,
+          "priceUsd": 1.644,
           "priceToken": 0.001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -1465,7 +1465,7 @@
           "startTime": "2026-08-27T03:40:43.000Z",
           "endTime": "2027-07-26T03:40:43.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -1504,7 +1504,7 @@
           "startTime": "2026-10-02T15:27:45.000Z",
           "endTime": "2026-12-31T15:29:45.000Z",
           "isFree": false,
-          "priceUsd": 0.633,
+          "priceUsd": 0.657,
           "priceToken": 0.0004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1543,7 +1543,7 @@
           "startTime": "2026-10-16T14:32:05.000Z",
           "endTime": "2027-01-23T14:42:05.000Z",
           "isFree": false,
-          "priceUsd": 1.423,
+          "priceUsd": 1.479,
           "priceToken": 0.0009,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -1582,7 +1582,7 @@
           "startTime": "2026-10-12T13:09:07.000Z",
           "endTime": "2027-10-12T13:09:07.000Z",
           "isFree": false,
-          "priceUsd": 79.085,
+          "priceUsd": 82.147,
           "priceToken": 0.05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10
@@ -1621,7 +1621,7 @@
           "startTime": "2026-10-02T07:33:37.000Z",
           "endTime": "2026-12-31T07:35:37.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1660,7 +1660,7 @@
           "startTime": "2026-09-28T12:20:30.000Z",
           "endTime": "2027-08-27T12:25:30.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 35
@@ -1699,7 +1699,7 @@
           "startTime": "2026-10-02T15:49:41.000Z",
           "endTime": "2027-05-24T15:51:41.000Z",
           "isFree": false,
-          "priceUsd": 1.424,
+          "priceUsd": 1.479,
           "priceToken": 0.0009,
           "tokenSymbol": "ETH",
           "maxPerWallet": 35
@@ -1749,7 +1749,7 @@
           "startTime": "2026-10-01T12:48:01.000Z",
           "endTime": "2027-10-01T12:48:01.000Z",
           "isFree": false,
-          "priceUsd": 7.907,
+          "priceUsd": 8.218,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10
@@ -1799,7 +1799,7 @@
           "startTime": "2026-10-01T12:55:33.000Z",
           "endTime": "2027-10-01T12:55:33.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -1838,7 +1838,7 @@
           "startTime": "2026-10-02T07:12:00.000Z",
           "endTime": "2026-12-31T07:13:00.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -1877,7 +1877,7 @@
           "startTime": "2026-09-28T12:25:07.000Z",
           "endTime": "2027-08-27T12:30:07.000Z",
           "isFree": false,
-          "priceUsd": 0.253,
+          "priceUsd": 0.263,
           "priceToken": 0.00016,
           "tokenSymbol": "ETH",
           "maxPerWallet": 39
@@ -1916,7 +1916,7 @@
           "startTime": "2026-09-29T14:18:36.000Z",
           "endTime": "2027-09-29T14:18:36.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -1955,7 +1955,7 @@
           "startTime": "2026-10-21T04:52:24.000Z",
           "endTime": "2027-10-21T04:52:24.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -1994,7 +1994,7 @@
           "startTime": "2026-09-30T08:02:50.000Z",
           "endTime": "2027-01-08T08:02:50.000Z",
           "isFree": false,
-          "priceUsd": 31.634,
+          "priceUsd": 32.859,
           "priceToken": 0.02,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10
@@ -2033,7 +2033,7 @@
           "startTime": "2026-10-08T00:24:57.000Z",
           "endTime": "2027-01-06T00:25:57.000Z",
           "isFree": false,
-          "priceUsd": 3.163,
+          "priceUsd": 3.286,
           "priceToken": 0.002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -2072,7 +2072,7 @@
           "startTime": "2026-10-14T12:55:14.000Z",
           "endTime": "2027-10-09T12:55:14.000Z",
           "isFree": false,
-          "priceUsd": 8.698,
+          "priceUsd": 9.036,
           "priceToken": 0.0055,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2111,7 +2111,7 @@
           "startTime": "2026-10-06T03:01:05.000Z",
           "endTime": "2027-08-01T03:21:05.000Z",
           "isFree": false,
-          "priceUsd": 11.07,
+          "priceUsd": 11.505,
           "priceToken": 0.007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -2150,7 +2150,7 @@
           "startTime": "2026-10-22T04:20:15.000Z",
           "endTime": "2027-10-22T04:20:15.000Z",
           "isFree": false,
-          "priceUsd": 3.163,
+          "priceUsd": 3.286,
           "priceToken": 0.002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2159,45 +2159,6 @@
       "twitterUsername": "KenzoA283019",
       "discordUrl": null,
       "externalUrl": null,
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": true
-    },
-    {
-      "slug": "mr-robinjimmy",
-      "name": "Mr RobinJimmy",
-      "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/mr-robinjimmy/image_type_logo/402c1796c45473de076d503c03f6ff/a6402c1796c45473de076d503c03f6ff.jpeg",
-      "openseaUrl": "https://opensea.io/collection/mr-robinjimmy/overview",
-      "contractAddress": "0x5abf8e0d5bf0e442b4fe0ca10b5b0d79fb43576e",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x5abf8e0d5bf0e442b4fe0ca10b5b0d79fb43576e",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 209,
-      "maxSupply": 9999,
-      "remainingSupply": 9790,
-      "mintPercent": 2.1,
-      "hasFree": false,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Public stage",
-          "status": "LIVE",
-          "startTime": "2026-09-30T00:52:06.000Z",
-          "endTime": "2027-08-29T00:57:06.000Z",
-          "isFree": false,
-          "priceUsd": 0.301,
-          "priceToken": 0.00019,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 35
-        }
-      ],
-      "twitterUsername": "BulukBuluk6175",
-      "discordUrl": null,
-      "externalUrl": "https://opensea.io/collection/robinjimmy/overview",
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": true
@@ -2228,7 +2189,7 @@
           "startTime": "2026-09-28T22:45:26.000Z",
           "endTime": "2027-07-25T22:55:26.000Z",
           "isFree": false,
-          "priceUsd": 521.888,
+          "priceUsd": 542.371,
           "priceToken": 0.33,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2240,6 +2201,45 @@
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": false
+    },
+    {
+      "slug": "mr-robinjimmy",
+      "name": "Mr RobinJimmy",
+      "description": "",
+      "imageUrl": "https://i2c.seadn.io/collection/mr-robinjimmy/image_type_logo/402c1796c45473de076d503c03f6ff/a6402c1796c45473de076d503c03f6ff.jpeg",
+      "openseaUrl": "https://opensea.io/collection/mr-robinjimmy/overview",
+      "contractAddress": "0x5abf8e0d5bf0e442b4fe0ca10b5b0d79fb43576e",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x5abf8e0d5bf0e442b4fe0ca10b5b0d79fb43576e",
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "LIVE",
+      "isSoldOut": false,
+      "itemsMinted": 209,
+      "maxSupply": 9999,
+      "remainingSupply": 9790,
+      "mintPercent": 2.1,
+      "hasFree": false,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Public stage",
+          "status": "LIVE",
+          "startTime": "2026-09-30T00:52:06.000Z",
+          "endTime": "2027-08-29T00:57:06.000Z",
+          "isFree": false,
+          "priceUsd": 0.312,
+          "priceToken": 0.00019,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 35
+        }
+      ],
+      "twitterUsername": "BulukBuluk6175",
+      "discordUrl": null,
+      "externalUrl": "https://opensea.io/collection/robinjimmy/overview",
+      "telegramUrl": null,
+      "isVerified": false,
+      "hasSocial": true
     },
     {
       "slug": "rh-orangs-887756364",
@@ -2267,7 +2267,7 @@
           "startTime": "2026-10-07T16:30:58.000Z",
           "endTime": "2027-06-13T16:30:58.000Z",
           "isFree": false,
-          "priceUsd": 3.163,
+          "priceUsd": 3.286,
           "priceToken": 0.002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -2306,7 +2306,7 @@
           "startTime": "2026-10-14T10:10:38.000Z",
           "endTime": "2027-08-10T10:10:38.000Z",
           "isFree": false,
-          "priceUsd": 1.898,
+          "priceUsd": 1.972,
           "priceToken": 0.0012,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2345,7 +2345,7 @@
           "startTime": "2026-10-19T03:17:42.000Z",
           "endTime": "2027-10-19T03:17:42.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2384,7 +2384,7 @@
           "startTime": "2026-09-20T14:49:00.000Z",
           "endTime": "2027-06-17T14:49:00.000Z",
           "isFree": false,
-          "priceUsd": 2451.294,
+          "priceUsd": 2546.573,
           "priceToken": 1.55,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2423,7 +2423,7 @@
           "startTime": "2026-10-21T04:20:55.000Z",
           "endTime": "2027-10-21T04:20:55.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2462,7 +2462,7 @@
           "startTime": "2026-10-19T03:02:14.000Z",
           "endTime": "2027-10-19T03:02:14.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2501,7 +2501,7 @@
           "startTime": "2026-10-21T05:10:49.000Z",
           "endTime": "2027-10-21T05:10:49.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2540,7 +2540,7 @@
           "startTime": "2026-10-14T07:37:20.000Z",
           "endTime": "2027-10-09T07:37:20.000Z",
           "isFree": false,
-          "priceUsd": 28.471,
+          "priceUsd": 29.573,
           "priceToken": 0.018,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2579,7 +2579,7 @@
           "startTime": "2026-10-15T06:45:25.000Z",
           "endTime": "2027-10-15T06:45:25.000Z",
           "isFree": false,
-          "priceUsd": 0.475,
+          "priceUsd": 0.493,
           "priceToken": 0.0003,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -2618,7 +2618,7 @@
           "startTime": "2026-08-11T15:21:22.000Z",
           "endTime": "2026-08-11T15:24:22.000Z",
           "isFree": false,
-          "priceUsd": 3.163,
+          "priceUsd": 3.286,
           "priceToken": 0.002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -2629,7 +2629,7 @@
           "startTime": "2026-08-11T15:24:22.000Z",
           "endTime": "2027-07-10T15:24:22.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -2668,7 +2668,7 @@
           "startTime": "2026-09-20T05:49:00.000Z",
           "endTime": "2027-08-26T05:54:00.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.821,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 15
@@ -2707,7 +2707,7 @@
           "startTime": "2026-09-29T11:54:04.000Z",
           "endTime": "2027-09-24T11:54:04.000Z",
           "isFree": false,
-          "priceUsd": 23.722,
+          "priceUsd": 24.653,
           "priceToken": 0.015,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2746,7 +2746,7 @@
           "startTime": "2026-09-29T07:15:29.000Z",
           "endTime": "2027-09-29T07:15:29.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2785,7 +2785,7 @@
           "startTime": "2026-09-28T22:36:18.000Z",
           "endTime": "2027-06-15T22:36:18.000Z",
           "isFree": false,
-          "priceUsd": 12.177,
+          "priceUsd": 12.651,
           "priceToken": 0.0077,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -2824,7 +2824,7 @@
           "startTime": "2026-10-02T07:49:20.000Z",
           "endTime": "2026-12-31T07:51:20.000Z",
           "isFree": false,
-          "priceUsd": 1.107,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -2863,7 +2863,7 @@
           "startTime": "2026-09-28T11:58:25.000Z",
           "endTime": "2027-09-28T11:58:25.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2902,7 +2902,7 @@
           "startTime": "2026-09-29T14:45:27.000Z",
           "endTime": "2027-07-26T14:45:27.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -2941,7 +2941,7 @@
           "startTime": "2026-09-29T07:20:24.000Z",
           "endTime": "2027-09-29T07:20:24.000Z",
           "isFree": false,
-          "priceUsd": 0.317,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5
@@ -3002,7 +3002,7 @@
           "startTime": "2026-09-28T00:00:31.000Z",
           "endTime": "2027-01-06T00:00:31.000Z",
           "isFree": false,
-          "priceUsd": 0.063,
+          "priceUsd": 0.066,
           "priceToken": 4e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 13
@@ -3041,7 +3041,7 @@
           "startTime": "2026-09-29T13:35:22.000Z",
           "endTime": "2027-07-26T13:35:22.000Z",
           "isFree": false,
-          "priceUsd": 1565.636,
+          "priceUsd": 1626.728,
           "priceToken": 0.99,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3080,7 +3080,7 @@
           "startTime": "2026-10-05T10:00:41.000Z",
           "endTime": "2027-04-22T10:00:41.000Z",
           "isFree": false,
-          "priceUsd": 2.374,
+          "priceUsd": 2.464,
           "priceToken": 0.0015,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3119,7 +3119,7 @@
           "startTime": "2026-10-08T21:16:00.000Z",
           "endTime": "2027-08-04T21:16:00.000Z",
           "isFree": false,
-          "priceUsd": 28.467,
+          "priceUsd": 29.573,
           "priceToken": 0.018,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3158,7 +3158,7 @@
           "startTime": "2026-10-01T13:46:41.000Z",
           "endTime": "2027-09-26T13:46:41.000Z",
           "isFree": false,
-          "priceUsd": 28.471,
+          "priceUsd": 29.573,
           "priceToken": 0.018,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3236,7 +3236,7 @@
           "startTime": "2026-09-29T13:39:08.000Z",
           "endTime": "2027-07-26T13:39:08.000Z",
           "isFree": false,
-          "priceUsd": 52.196,
+          "priceUsd": 54.237,
           "priceToken": 0.033,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3275,7 +3275,7 @@
           "startTime": "2026-10-14T00:48:57.000Z",
           "endTime": "2027-09-10T01:03:57.000Z",
           "isFree": false,
-          "priceUsd": 86.98,
+          "priceUsd": 90.395,
           "priceToken": 0.055,
           "tokenSymbol": "ETH",
           "maxPerWallet": 50
@@ -3314,7 +3314,7 @@
           "startTime": "2026-08-27T02:43:32.000Z",
           "endTime": "2026-08-27T02:45:32.000Z",
           "isFree": false,
-          "priceUsd": 0.949,
+          "priceUsd": 0.986,
           "priceToken": 0.0006,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3325,7 +3325,7 @@
           "startTime": "2026-08-27T02:45:32.000Z",
           "endTime": "2027-02-22T02:45:32.000Z",
           "isFree": false,
-          "priceUsd": 0.633,
+          "priceUsd": 0.657,
           "priceToken": 0.0004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3403,7 +3403,7 @@
           "startTime": "2026-09-29T14:43:48.000Z",
           "endTime": "2027-09-29T14:43:48.000Z",
           "isFree": false,
-          "priceUsd": 7.907,
+          "priceUsd": 8.215,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3442,7 +3442,7 @@
           "startTime": "2026-09-28T13:10:19.000Z",
           "endTime": "2027-07-25T13:10:19.000Z",
           "isFree": false,
-          "priceUsd": 0.316,
+          "priceUsd": 0.329,
           "priceToken": 0.0002,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3481,7 +3481,7 @@
           "startTime": "2026-09-28T16:30:03.000Z",
           "endTime": "2027-07-25T16:30:03.000Z",
           "isFree": false,
-          "priceUsd": 41.908,
+          "priceUsd": 43.554,
           "priceToken": 0.0265,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3520,7 +3520,7 @@
           "startTime": "2026-09-22T01:45:36.000Z",
           "endTime": "2027-04-08T01:45:36.000Z",
           "isFree": false,
-          "priceUsd": 0.633,
+          "priceUsd": 0.657,
           "priceToken": 0.0004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3570,7 +3570,7 @@
           "startTime": "2026-09-29T14:22:32.000Z",
           "endTime": "2027-09-29T14:22:32.000Z",
           "isFree": false,
-          "priceUsd": 7.909,
+          "priceUsd": 8.215,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3609,7 +3609,7 @@
           "startTime": "2026-09-28T14:13:31.000Z",
           "endTime": "2027-07-25T14:13:31.000Z",
           "isFree": false,
-          "priceUsd": 13.917,
+          "priceUsd": 14.463,
           "priceToken": 0.0088,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3648,7 +3648,7 @@
           "startTime": "2026-10-17T13:18:26.000Z",
           "endTime": "2027-01-15T13:23:26.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3698,7 +3698,7 @@
           "startTime": "2026-09-29T14:53:44.000Z",
           "endTime": "2027-09-29T14:53:44.000Z",
           "isFree": false,
-          "priceUsd": 7.909,
+          "priceUsd": 8.215,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3737,7 +3737,7 @@
           "startTime": "2026-09-28T16:28:20.000Z",
           "endTime": "2027-07-25T16:28:20.000Z",
           "isFree": false,
-          "priceUsd": 10.281,
+          "priceUsd": 10.679,
           "priceToken": 0.0065,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -3776,7 +3776,7 @@
           "startTime": "2026-10-07T15:04:15.000Z",
           "endTime": "2027-01-15T15:04:15.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -3815,7 +3815,7 @@
           "startTime": "2026-10-17T16:38:49.000Z",
           "endTime": "2027-01-15T16:43:49.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3854,7 +3854,7 @@
           "startTime": "2026-10-17T13:24:51.000Z",
           "endTime": "2027-01-15T13:29:51.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3893,7 +3893,7 @@
           "startTime": "2026-10-17T16:40:31.000Z",
           "endTime": "2027-01-15T16:45:31.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.821,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3932,7 +3932,7 @@
           "startTime": "2026-11-05T13:05:28.000Z",
           "endTime": "2027-02-03T13:10:28.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -3971,7 +3971,7 @@
           "startTime": "2026-10-17T13:22:48.000Z",
           "endTime": "2027-01-15T13:27:48.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -4010,7 +4010,7 @@
           "startTime": "2026-10-06T15:56:00.000Z",
           "endTime": "2027-07-03T15:56:00.000Z",
           "isFree": false,
-          "priceUsd": 28.467,
+          "priceUsd": 29.573,
           "priceToken": 0.018,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4049,7 +4049,7 @@
           "startTime": "2026-10-17T16:34:46.000Z",
           "endTime": "2027-01-15T16:39:46.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -4088,7 +4088,7 @@
           "startTime": "2026-09-29T11:36:08.000Z",
           "endTime": "2027-08-16T11:51:08.000Z",
           "isFree": false,
-          "priceUsd": 0.633,
+          "priceUsd": 0.657,
           "priceToken": 0.0004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -4127,7 +4127,7 @@
           "startTime": "2026-10-17T16:31:30.000Z",
           "endTime": "2027-01-15T16:36:30.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.822,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -4177,7 +4177,7 @@
           "startTime": "2026-09-29T15:39:53.000Z",
           "endTime": "2027-09-29T15:39:53.000Z",
           "isFree": false,
-          "priceUsd": 7.907,
+          "priceUsd": 8.216,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -4216,7 +4216,7 @@
           "startTime": "2026-09-28T12:54:07.000Z",
           "endTime": "2027-07-25T12:54:07.000Z",
           "isFree": false,
-          "priceUsd": 23.722,
+          "priceUsd": 24.647,
           "priceToken": 0.015,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4255,7 +4255,7 @@
           "startTime": "2026-10-03T05:56:44.000Z",
           "endTime": "2027-01-11T05:56:44.000Z",
           "isFree": false,
-          "priceUsd": 0.07,
+          "priceUsd": 0.073,
           "priceToken": 4.44e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 20
@@ -4394,7 +4394,7 @@
           "startTime": "2026-09-29T11:29:07.000Z",
           "endTime": "2027-08-16T11:44:07.000Z",
           "isFree": false,
-          "priceUsd": 0.791,
+          "priceUsd": 0.821,
           "priceToken": 0.0005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -4433,7 +4433,7 @@
           "startTime": "2026-10-04T23:06:09.000Z",
           "endTime": "2027-09-02T23:12:09.000Z",
           "isFree": false,
-          "priceUsd": 0.332,
+          "priceUsd": 0.345,
           "priceToken": 0.00021,
           "tokenSymbol": "ETH",
           "maxPerWallet": 39
@@ -4472,7 +4472,7 @@
           "startTime": "2026-10-14T04:44:00.000Z",
           "endTime": "2027-05-09T04:44:00.000Z",
           "isFree": false,
-          "priceUsd": 553.508,
+          "priceUsd": 575.033,
           "priceToken": 0.35,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -4511,7 +4511,7 @@
           "startTime": "2026-10-03T07:17:00.000Z",
           "endTime": "2027-01-01T07:17:00.000Z",
           "isFree": false,
-          "priceUsd": 12.652,
+          "priceUsd": 13.145,
           "priceToken": 0.008,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
@@ -4550,7 +4550,7 @@
           "startTime": "2026-09-29T16:28:49.000Z",
           "endTime": "2027-01-06T16:33:49.000Z",
           "isFree": false,
-          "priceUsd": 1.108,
+          "priceUsd": 1.15,
           "priceToken": 0.0007,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1111
@@ -4562,6 +4562,45 @@
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": true
+    },
+    {
+      "slug": "robinbones-club-built",
+      "name": "RobinBones Club Built",
+      "description": "",
+      "imageUrl": "https://i2c.seadn.io/collection/robinbones-club-built/image_type_logo/b118a132dd45bca237fcecd8a1020f/c0b118a132dd45bca237fcecd8a1020f.jpeg",
+      "openseaUrl": "https://opensea.io/collection/robinbones-club-built/overview",
+      "contractAddress": "0x639c0aba2c9822a3703373ea0fe60339a8ea849b",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x639c0aba2c9822a3703373ea0fe60339a8ea849b",
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "LIVE",
+      "isSoldOut": false,
+      "itemsMinted": 1800,
+      "maxSupply": 10000,
+      "remainingSupply": 8200,
+      "mintPercent": 18.0,
+      "hasFree": false,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Public stage",
+          "status": "LIVE",
+          "startTime": "2026-10-22T06:17:01.000Z",
+          "endTime": "2027-08-18T06:17:01.000Z",
+          "isFree": false,
+          "priceUsd": 14.46,
+          "priceToken": 0.0088,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 100
+        }
+      ],
+      "twitterUsername": null,
+      "discordUrl": null,
+      "externalUrl": null,
+      "telegramUrl": null,
+      "isVerified": false,
+      "hasSocial": false
     },
     {
       "slug": "squirrei-triad",
@@ -4600,49 +4639,10 @@
           "startTime": "2026-09-29T15:00:06.000Z",
           "endTime": "2027-09-29T15:00:06.000Z",
           "isFree": false,
-          "priceUsd": 7.907,
+          "priceUsd": 8.218,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10000
-        }
-      ],
-      "twitterUsername": null,
-      "discordUrl": null,
-      "externalUrl": null,
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": false
-    },
-    {
-      "slug": "robinbones-club-built",
-      "name": "RobinBones Club Built",
-      "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/robinbones-club-built/image_type_logo/b118a132dd45bca237fcecd8a1020f/c0b118a132dd45bca237fcecd8a1020f.jpeg",
-      "openseaUrl": "https://opensea.io/collection/robinbones-club-built/overview",
-      "contractAddress": "0x639c0aba2c9822a3703373ea0fe60339a8ea849b",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x639c0aba2c9822a3703373ea0fe60339a8ea849b",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 1800,
-      "maxSupply": 10000,
-      "remainingSupply": 8200,
-      "mintPercent": 18.0,
-      "hasFree": false,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Public stage",
-          "status": "LIVE",
-          "startTime": "2026-10-22T06:17:01.000Z",
-          "endTime": "2027-08-18T06:17:01.000Z",
-          "isFree": false,
-          "priceUsd": 13.919,
-          "priceToken": 0.0088,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 100
         }
       ],
       "twitterUsername": null,
@@ -4678,7 +4678,7 @@
           "startTime": "2026-10-17T14:32:52.000Z",
           "endTime": "2027-08-13T14:32:52.000Z",
           "isFree": false,
-          "priceUsd": 13.917,
+          "priceUsd": 14.458,
           "priceToken": 0.0088,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4728,7 +4728,7 @@
           "startTime": "2026-10-14T02:23:42.000Z",
           "endTime": "2027-10-14T02:23:42.000Z",
           "isFree": false,
-          "priceUsd": 23.722,
+          "priceUsd": 24.647,
           "priceToken": 0.015,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4767,7 +4767,7 @@
           "startTime": "2026-10-08T12:29:00.000Z",
           "endTime": "2027-07-05T12:29:00.000Z",
           "isFree": false,
-          "priceUsd": 23.722,
+          "priceUsd": 24.644,
           "priceToken": 0.015,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4806,7 +4806,7 @@
           "startTime": "2026-10-06T19:00:00.000Z",
           "endTime": "2027-10-06T19:00:00.000Z",
           "isFree": false,
-          "priceUsd": 3.796,
+          "priceUsd": 3.943,
           "priceToken": 0.0024,
           "tokenSymbol": "ETH",
           "maxPerWallet": 25
@@ -4845,7 +4845,7 @@
           "startTime": "2026-12-19T09:33:28.000Z",
           "endTime": "2027-05-01T09:47:28.000Z",
           "isFree": false,
-          "priceUsd": 7.907,
+          "priceUsd": 8.215,
           "priceToken": 0.005,
           "tokenSymbol": "ETH",
           "maxPerWallet": 5555
@@ -4884,7 +4884,7 @@
           "startTime": "2026-10-21T23:12:48.000Z",
           "endTime": "2027-01-29T23:12:48.000Z",
           "isFree": false,
-          "priceUsd": 25.304,
+          "priceUsd": 26.297,
           "priceToken": 0.016,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4923,7 +4923,7 @@
           "startTime": "2026-11-07T01:05:45.000Z",
           "endTime": "2027-08-14T01:05:45.000Z",
           "isFree": false,
-          "priceUsd": 13.917,
+          "priceUsd": 14.458,
           "priceToken": 0.0088,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -4948,9 +4948,9 @@
       "chainIdentifier": "robinhood",
       "overallStatus": "LIVE",
       "isSoldOut": false,
-      "itemsMinted": 9,
+      "itemsMinted": 11,
       "maxSupply": 2499,
-      "remainingSupply": 2490,
+      "remainingSupply": 2488,
       "mintPercent": 0.4,
       "hasFree": true,
       "isPublicFree": false,
@@ -4984,7 +4984,7 @@
           "startTime": "2026-12-31T20:59:00.000Z",
           "endTime": "2027-01-02T20:59:00.000Z",
           "isFree": false,
-          "priceUsd": 6.327,
+          "priceUsd": 6.572,
           "priceToken": 0.004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 2
@@ -5045,7 +5045,7 @@
           "startTime": "2026-12-24T12:00:00.000Z",
           "endTime": "2027-04-28T11:59:00.000Z",
           "isFree": false,
-          "priceUsd": 0.04,
+          "priceUsd": 0.041,
           "priceToken": 2.5e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 33
@@ -5084,7 +5084,7 @@
           "startTime": "2026-12-29T16:09:30.000Z",
           "endTime": "2027-12-24T16:12:30.000Z",
           "isFree": false,
-          "priceUsd": 79.074,
+          "priceUsd": 82.147,
           "priceToken": 0.05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 2222
@@ -5173,7 +5173,7 @@
           "startTime": "2026-12-30T15:00:06.000Z",
           "endTime": "2026-12-30T18:29:06.000Z",
           "isFree": false,
-          "priceUsd": 0.1,
+          "priceUsd": 0.104,
           "priceToken": 6.3e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 15
@@ -5184,7 +5184,7 @@
           "startTime": "2026-12-30T18:29:06.000Z",
           "endTime": "2026-12-30T18:30:06.000Z",
           "isFree": false,
-          "priceUsd": 0.474,
+          "priceUsd": 0.493,
           "priceToken": 0.0003,
           "tokenSymbol": "ETH",
           "maxPerWallet": 15
@@ -5195,7 +5195,7 @@
           "startTime": "2026-12-30T18:30:06.000Z",
           "endTime": "2026-12-31T18:29:06.000Z",
           "isFree": false,
-          "priceUsd": 1.423,
+          "priceUsd": 1.479,
           "priceToken": 0.0009,
           "tokenSymbol": "ETH",
           "maxPerWallet": 25
@@ -5256,7 +5256,7 @@
           "startTime": "2027-01-16T18:30:12.000Z",
           "endTime": "2027-01-18T18:30:12.000Z",
           "isFree": false,
-          "priceUsd": 3.954,
+          "priceUsd": 4.107,
           "priceToken": 0.0025,
           "tokenSymbol": "ETH",
           "maxPerWallet": 4
@@ -5268,56 +5268,6 @@
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": false
-    },
-    {
-      "slug": "wizhooksa",
-      "name": "WIZHOOKSA",
-      "description": "WIZHOOKSA is a collection of 3,333 unique NFTs on the Robinhood Blockchain. Each character is handmade and created using over 300 different traits, giving every NFT its own look and personality. Made with creativity, care, and attention to detail.",
-      "imageUrl": "https://i2c.seadn.io/collection/wizhooksa/image_type_logo/3950e93d097fe2962cc4e1fa4401e7/ef3950e93d097fe2962cc4e1fa4401e7.png",
-      "openseaUrl": "https://opensea.io/collection/wizhooksa/overview",
-      "contractAddress": "0x7b566668d85b0e88002a41c98a31afb1fd4fdf43",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x7b566668d85b0e88002a41c98a31afb1fd4fdf43",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 866,
-      "maxSupply": 1969,
-      "remainingSupply": 1103,
-      "mintPercent": 44.0,
-      "hasFree": true,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Team",
-          "status": "ENDED",
-          "startTime": "2026-12-30T18:30:00.000Z",
-          "endTime": "2026-12-30T18:40:00.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 3333
-        },
-        {
-          "label": "Public sale",
-          "status": "LIVE",
-          "startTime": "2026-12-30T18:40:00.000Z",
-          "endTime": "2027-01-02T18:40:00.000Z",
-          "isFree": false,
-          "priceUsd": 0.055,
-          "priceToken": 3.5e-05,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 25
-        }
-      ],
-      "twitterUsername": "WIZHOOKSA",
-      "discordUrl": null,
-      "externalUrl": null,
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": true
     },
     {
       "slug": "the-sugar-munchies",
@@ -5356,7 +5306,7 @@
           "startTime": "2026-10-22T08:30:00.000Z",
           "endTime": "2027-10-22T08:30:00.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1111
@@ -5370,6 +5320,56 @@
       "hasSocial": false
     },
     {
+      "slug": "wizhooksa",
+      "name": "WIZHOOKSA",
+      "description": "WIZHOOKSA is a collection of 3,333 unique NFTs on the Robinhood Blockchain. Each character is handmade and created using over 300 different traits, giving every NFT its own look and personality. Made with creativity, care, and attention to detail.",
+      "imageUrl": "https://i2c.seadn.io/collection/wizhooksa/image_type_logo/3950e93d097fe2962cc4e1fa4401e7/ef3950e93d097fe2962cc4e1fa4401e7.png",
+      "openseaUrl": "https://opensea.io/collection/wizhooksa/overview",
+      "contractAddress": "0x7b566668d85b0e88002a41c98a31afb1fd4fdf43",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x7b566668d85b0e88002a41c98a31afb1fd4fdf43",
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "LIVE",
+      "isSoldOut": false,
+      "itemsMinted": 881,
+      "maxSupply": 1969,
+      "remainingSupply": 1088,
+      "mintPercent": 44.7,
+      "hasFree": true,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Team",
+          "status": "ENDED",
+          "startTime": "2026-12-30T18:30:00.000Z",
+          "endTime": "2026-12-30T18:40:00.000Z",
+          "isFree": true,
+          "priceUsd": 0.0,
+          "priceToken": 0.0,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 3333
+        },
+        {
+          "label": "Public sale",
+          "status": "LIVE",
+          "startTime": "2026-12-30T18:40:00.000Z",
+          "endTime": "2027-01-02T18:40:00.000Z",
+          "isFree": false,
+          "priceUsd": 0.058,
+          "priceToken": 3.5e-05,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 25
+        }
+      ],
+      "twitterUsername": "WIZHOOKSA",
+      "discordUrl": null,
+      "externalUrl": null,
+      "telegramUrl": null,
+      "isVerified": false,
+      "hasSocial": true
+    },
+    {
       "slug": "meow-co-v2",
       "name": "Meow & Co v2",
       "description": "A collection of 2222 Meow PFPs establishing a new order.\n\nWe are more than pixels; we are a movement.",
@@ -5381,10 +5381,10 @@
       "chainIdentifier": "robinhood",
       "overallStatus": "LIVE",
       "isSoldOut": false,
-      "itemsMinted": 1172,
+      "itemsMinted": 1177,
       "maxSupply": 2222,
-      "remainingSupply": 1050,
-      "mintPercent": 52.7,
+      "remainingSupply": 1045,
+      "mintPercent": 53.0,
       "hasFree": true,
       "isPublicFree": false,
       "earliestUpcoming": "2026-12-31T16:00:00+00:00",
@@ -5489,7 +5489,7 @@
           "startTime": "2026-12-30T17:20:49.000Z",
           "endTime": "2027-07-31T18:10:49.000Z",
           "isFree": false,
-          "priceUsd": 5.535,
+          "priceUsd": 5.752,
           "priceToken": 0.0035,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1111
@@ -5514,19 +5514,19 @@
       "chainIdentifier": "robinhood",
       "overallStatus": "LIVE",
       "isSoldOut": false,
-      "itemsMinted": 165,
+      "itemsMinted": 176,
       "maxSupply": 1111,
-      "remainingSupply": 946,
-      "mintPercent": 14.9,
+      "remainingSupply": 935,
+      "mintPercent": 15.8,
       "hasFree": true,
       "isPublicFree": false,
-      "earliestUpcoming": null,
+      "earliestUpcoming": "2027-01-01T00:28:00+00:00",
       "stages": [
         {
           "label": "OG list",
           "status": "ENDED",
-          "startTime": "2026-12-29T16:25:55.000Z",
-          "endTime": "2026-12-29T16:28:55.000Z",
+          "startTime": "2026-12-31T00:25:00.000Z",
+          "endTime": "2026-12-31T00:28:00.000Z",
           "isFree": true,
           "priceUsd": 0.0,
           "priceToken": 0.0,
@@ -5535,9 +5535,9 @@
         },
         {
           "label": "Allowlist",
-          "status": "ENDED",
-          "startTime": "2026-12-29T16:28:55.000Z",
-          "endTime": "2026-12-30T16:28:55.000Z",
+          "status": "LIVE",
+          "startTime": "2026-12-31T00:28:00.000Z",
+          "endTime": "2027-01-01T00:28:00.000Z",
           "isFree": true,
           "priceUsd": 0.0,
           "priceToken": 0.0,
@@ -5546,11 +5546,11 @@
         },
         {
           "label": "Public sale",
-          "status": "LIVE",
-          "startTime": "2026-12-30T16:28:55.000Z",
-          "endTime": "2027-01-22T16:28:55.000Z",
+          "status": "UPCOMING",
+          "startTime": "2027-01-01T00:28:00.000Z",
+          "endTime": "2027-01-24T00:28:00.000Z",
           "isFree": false,
-          "priceUsd": 1.424,
+          "priceUsd": 1.479,
           "priceToken": 0.0009,
           "tokenSymbol": "ETH",
           "maxPerWallet": 3
@@ -5589,7 +5589,7 @@
           "startTime": "2026-12-29T16:38:03.000Z",
           "endTime": "2027-12-24T16:39:03.000Z",
           "isFree": false,
-          "priceUsd": 79.074,
+          "priceUsd": 82.147,
           "priceToken": 0.05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -5628,7 +5628,7 @@
           "startTime": "2026-12-29T16:29:33.000Z",
           "endTime": "2027-12-24T16:32:33.000Z",
           "isFree": false,
-          "priceUsd": 79.074,
+          "priceUsd": 82.147,
           "priceToken": 0.05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1000
@@ -5678,7 +5678,7 @@
           "startTime": "2026-10-22T08:30:00.000Z",
           "endTime": "2027-10-22T08:30:00.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1111
@@ -5717,7 +5717,7 @@
           "startTime": "2026-10-22T08:00:00.000Z",
           "endTime": "2027-10-22T08:00:00.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1111
@@ -5778,7 +5778,7 @@
           "startTime": "2026-12-24T07:34:05.000Z",
           "endTime": "2027-01-02T07:33:05.000Z",
           "isFree": false,
-          "priceUsd": 0.158,
+          "priceUsd": 0.164,
           "priceToken": 0.0001,
           "tokenSymbol": "ETH",
           "maxPerWallet": 3
@@ -5790,67 +5790,6 @@
       "telegramUrl": null,
       "isVerified": false,
       "hasSocial": false
-    },
-    {
-      "slug": "nuddies-fan",
-      "name": "NUDDIES FAN",
-      "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/nuddies-fan/image_type_logo/4bc6982a3526f4e5409ef4ad5ab67b/754bc6982a3526f4e5409ef4ad5ab67b.png",
-      "openseaUrl": "https://opensea.io/collection/nuddies-fan/overview",
-      "contractAddress": "0x5e9d2f059a65cbf25e8913a7a83b17cd047ca9bb",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x5e9d2f059a65cbf25e8913a7a83b17cd047ca9bb",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 754,
-      "maxSupply": 1111,
-      "remainingSupply": 357,
-      "mintPercent": 67.9,
-      "hasFree": true,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "OG list",
-          "status": "ENDED",
-          "startTime": "2026-12-29T16:55:00.000Z",
-          "endTime": "2026-12-29T16:58:00.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "Allowlist",
-          "status": "ENDED",
-          "startTime": "2026-12-29T16:58:00.000Z",
-          "endTime": "2026-12-30T13:20:00.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "Public sale",
-          "status": "LIVE",
-          "startTime": "2026-12-30T13:20:00.000Z",
-          "endTime": "2027-01-28T13:20:00.000Z",
-          "isFree": false,
-          "priceUsd": 1.424,
-          "priceToken": 0.0009,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1109
-        }
-      ],
-      "twitterUsername": null,
-      "discordUrl": null,
-      "externalUrl": "https://foxmint.app/",
-      "telegramUrl": "https://t.me/flowlex_com",
-      "isVerified": false,
-      "hasSocial": true
     },
     {
       "slug": "agent-minibots-672194474",
@@ -5889,7 +5828,7 @@
           "startTime": "2026-12-30T22:09:24.000Z",
           "endTime": "2027-01-04T22:09:24.000Z",
           "isFree": false,
-          "priceUsd": 0.06,
+          "priceUsd": 0.062,
           "priceToken": 3.8e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 1
@@ -5928,7 +5867,7 @@
           "startTime": "2026-12-29T15:58:00.000Z",
           "endTime": "2027-02-28T15:58:00.000Z",
           "isFree": false,
-          "priceUsd": 0.079,
+          "priceUsd": 0.082,
           "priceToken": 5e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 100
@@ -5953,10 +5892,10 @@
       "chainIdentifier": "robinhood",
       "overallStatus": "LIVE",
       "isSoldOut": false,
-      "itemsMinted": 741,
+      "itemsMinted": 750,
       "maxSupply": 888,
-      "remainingSupply": 147,
-      "mintPercent": 83.4,
+      "remainingSupply": 138,
+      "mintPercent": 84.5,
       "hasFree": true,
       "isPublicFree": false,
       "earliestUpcoming": null,
@@ -5978,7 +5917,7 @@
           "startTime": "2026-12-30T19:00:00.000Z",
           "endTime": "2027-01-07T18:59:00.000Z",
           "isFree": false,
-          "priceUsd": 6.327,
+          "priceUsd": 6.572,
           "priceToken": 0.004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 16
@@ -6003,10 +5942,10 @@
       "chainIdentifier": "robinhood",
       "overallStatus": "LIVE",
       "isSoldOut": false,
-      "itemsMinted": 521,
+      "itemsMinted": 535,
       "maxSupply": 666,
-      "remainingSupply": 145,
-      "mintPercent": 78.2,
+      "remainingSupply": 131,
+      "mintPercent": 80.3,
       "hasFree": false,
       "isPublicFree": false,
       "earliestUpcoming": null,
@@ -6017,7 +5956,7 @@
           "startTime": "2026-12-27T14:00:00.000Z",
           "endTime": "2026-12-27T15:00:00.000Z",
           "isFree": false,
-          "priceUsd": 6.326,
+          "priceUsd": 6.572,
           "priceToken": 0.004,
           "tokenSymbol": "ETH",
           "maxPerWallet": 2
@@ -6028,7 +5967,7 @@
           "startTime": "2026-12-27T15:00:00.000Z",
           "endTime": "2026-12-27T16:00:00.000Z",
           "isFree": false,
-          "priceUsd": 9.489,
+          "priceUsd": 9.858,
           "priceToken": 0.006,
           "tokenSymbol": "ETH",
           "maxPerWallet": 2
@@ -6039,7 +5978,7 @@
           "startTime": "2026-12-27T16:00:00.000Z",
           "endTime": "2027-01-02T16:00:00.000Z",
           "isFree": false,
-          "priceUsd": 9.489,
+          "priceUsd": 9.858,
           "priceToken": 0.006,
           "tokenSymbol": "ETH",
           "maxPerWallet": 10
@@ -6050,45 +5989,6 @@
       "externalUrl": "https://www.finonauts.com/",
       "telegramUrl": null,
       "isVerified": true,
-      "hasSocial": true
-    },
-    {
-      "slug": "rh-cockettes",
-      "name": "RH Cockettes",
-      "description": "1,000 pixel chickens on Robinhood Chain. They have hats, weapons and poor eyesight. No roadmap, no utility, CC0. When they're gone, they're gone.",
-      "imageUrl": "https://i2c.seadn.io/collection/rh-cockettes/image_type_logo/c18a2e430d2db070ec05d93879adb0/9fc18a2e430d2db070ec05d93879adb0.jpeg",
-      "openseaUrl": "https://opensea.io/collection/rh-cockettes/overview",
-      "contractAddress": "0x488221686e1869fcd95db5721cb2ee660ccf91e2",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x488221686e1869fcd95db5721cb2ee660ccf91e2",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
-      "isSoldOut": false,
-      "itemsMinted": 890,
-      "maxSupply": 1000,
-      "remainingSupply": 110,
-      "mintPercent": 89.0,
-      "hasFree": false,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Public FCFS",
-          "status": "LIVE",
-          "startTime": "2026-12-30T17:16:05.000Z",
-          "endTime": "2027-09-09T17:15:05.000Z",
-          "isFree": false,
-          "priceUsd": 13.917,
-          "priceToken": 0.0088,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 20
-        }
-      ],
-      "twitterUsername": null,
-      "discordUrl": null,
-      "externalUrl": "https://rh-cockettes.vercel.app/",
-      "telegramUrl": null,
-      "isVerified": false,
       "hasSocial": true
     },
     {
@@ -6117,7 +6017,7 @@
           "startTime": "2026-11-13T10:23:59.000Z",
           "endTime": "2026-12-16T12:21:59.000Z",
           "isFree": false,
-          "priceUsd": 12.177,
+          "priceUsd": 12.652,
           "priceToken": 0.0077,
           "tokenSymbol": "ETH",
           "maxPerWallet": 40
@@ -6128,7 +6028,7 @@
           "startTime": "2026-12-16T12:21:59.000Z",
           "endTime": "2026-12-31T12:20:59.000Z",
           "isFree": false,
-          "priceUsd": 13.917,
+          "priceUsd": 14.46,
           "priceToken": 0.0088,
           "tokenSymbol": "ETH",
           "maxPerWallet": 40
@@ -6178,7 +6078,7 @@
           "startTime": "2026-11-17T08:32:00.000Z",
           "endTime": "2026-11-17T08:33:00.000Z",
           "isFree": false,
-          "priceUsd": 12.652,
+          "priceUsd": 13.145,
           "priceToken": 0.008,
           "tokenSymbol": "ETH",
           "maxPerWallet": 2
@@ -6189,7 +6089,7 @@
           "startTime": "2026-11-17T08:33:00.000Z",
           "endTime": "2027-06-17T08:33:00.000Z",
           "isFree": false,
-          "priceUsd": 13.917,
+          "priceUsd": 14.46,
           "priceToken": 0.0088,
           "tokenSymbol": "ETH",
           "maxPerWallet": 40
@@ -6228,7 +6128,7 @@
           "startTime": "2026-11-23T13:44:00.000Z",
           "endTime": "2027-03-02T13:43:00.000Z",
           "isFree": false,
-          "priceUsd": 14.233,
+          "priceUsd": 14.788,
           "priceToken": 0.009,
           "tokenSymbol": "ETH",
           "maxPerWallet": 15
@@ -6292,65 +6192,65 @@
       "hasSocial": true
     },
     {
-      "slug": "takaistreet-rh",
-      "name": "Takai Street",
+      "slug": "nuddies-fan",
+      "name": "NUDDIES FAN",
       "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/takai-street-697587684/image_type_logo/5aee3a1462a5926b7d393dbfa1e93c/5b5aee3a1462a5926b7d393dbfa1e93c.png",
-      "openseaUrl": "https://opensea.io/collection/takaistreet-rh/overview",
-      "contractAddress": "0xfb54d37e45ef26b229c2fa1b9c3324780e9ca8ae",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0xfb54d37e45ef26b229c2fa1b9c3324780e9ca8ae",
+      "imageUrl": "https://i2c.seadn.io/collection/nuddies-fan/image_type_logo/4bc6982a3526f4e5409ef4ad5ab67b/754bc6982a3526f4e5409ef4ad5ab67b.png",
+      "openseaUrl": "https://opensea.io/collection/nuddies-fan/overview",
+      "contractAddress": "0x5e9d2f059a65cbf25e8913a7a83b17cd047ca9bb",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x5e9d2f059a65cbf25e8913a7a83b17cd047ca9bb",
       "chain": "Robinhood Chain",
       "chainIdentifier": "robinhood",
-      "overallStatus": "LIVE",
+      "overallStatus": "UPCOMING",
       "isSoldOut": false,
-      "itemsMinted": 628,
-      "maxSupply": 634,
-      "remainingSupply": 6,
-      "mintPercent": 99.1,
+      "itemsMinted": 754,
+      "maxSupply": 1111,
+      "remainingSupply": 357,
+      "mintPercent": 67.9,
       "hasFree": true,
       "isPublicFree": false,
-      "earliestUpcoming": null,
+      "earliestUpcoming": "2026-12-31T04:55:00+00:00",
       "stages": [
         {
-          "label": "Team reserve",
-          "status": "ENDED",
-          "startTime": "2026-12-30T17:00:00.000Z",
-          "endTime": "2026-12-30T17:30:00.000Z",
+          "label": "OG list",
+          "status": "UPCOMING",
+          "startTime": "2026-12-31T04:55:00.000Z",
+          "endTime": "2026-12-31T04:58:00.000Z",
           "isFree": true,
           "priceUsd": 0.0,
           "priceToken": 0.0,
           "tokenSymbol": "ETH",
-          "maxPerWallet": 10
+          "maxPerWallet": 1
         },
         {
           "label": "Allowlist",
-          "status": "ENDED",
-          "startTime": "2026-12-30T17:30:00.000Z",
-          "endTime": "2026-12-30T18:00:00.000Z",
-          "isFree": false,
-          "priceUsd": 0.854,
-          "priceToken": 0.00054,
+          "status": "UPCOMING",
+          "startTime": "2026-12-31T04:58:00.000Z",
+          "endTime": "2027-01-01T05:50:00.000Z",
+          "isFree": true,
+          "priceUsd": 0.0,
+          "priceToken": 0.0,
           "tokenSymbol": "ETH",
-          "maxPerWallet": 2
+          "maxPerWallet": 1
         },
         {
           "label": "Public sale",
-          "status": "LIVE",
-          "startTime": "2026-12-30T18:00:00.000Z",
-          "endTime": "2027-08-21T17:59:00.000Z",
+          "status": "UPCOMING",
+          "startTime": "2027-01-01T05:50:00.000Z",
+          "endTime": "2027-01-30T05:50:00.000Z",
           "isFree": false,
-          "priceUsd": 1.494,
-          "priceToken": 0.00094444,
+          "priceUsd": 1.479,
+          "priceToken": 0.0009,
           "tokenSymbol": "ETH",
-          "maxPerWallet": 30
+          "maxPerWallet": 1109
         }
       ],
       "twitterUsername": null,
       "discordUrl": null,
-      "externalUrl": null,
-      "telegramUrl": null,
+      "externalUrl": "https://foxmint.app/",
+      "telegramUrl": "https://t.me/flowlex_com",
       "isVerified": false,
-      "hasSocial": false
+      "hasSocial": true
     },
     {
       "slug": "bonkihood",
@@ -6378,7 +6278,7 @@
           "startTime": "2027-01-03T12:30:00.000Z",
           "endTime": "2027-01-05T12:30:00.000Z",
           "isFree": false,
-          "priceUsd": 0.111,
+          "priceUsd": 0.115,
           "priceToken": 7e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 2627
@@ -6464,222 +6364,6 @@
       "hasSocial": true
     },
     {
-      "slug": "axolotl-overview",
-      "name": "Axolotl",
-      "description": "Born in a lab. Built to escape.",
-      "imageUrl": "https://i2c.seadn.io/collection/axolotl-854979679/image_type_logo/36a410c0860484aa05b7ab77013250/3336a410c0860484aa05b7ab77013250.jpeg",
-      "openseaUrl": "https://opensea.io/collection/axolotl-overview/overview",
-      "contractAddress": "0xfc1b45295b9a8f359d97d28a9f8f176e1ccca59d",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0xfc1b45295b9a8f359d97d28a9f8f176e1ccca59d",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "SOLD_OUT",
-      "isSoldOut": true,
-      "itemsMinted": 2500,
-      "maxSupply": 2500,
-      "remainingSupply": 0,
-      "mintPercent": 100.0,
-      "hasFree": true,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "TEAM",
-          "status": "ENDED",
-          "startTime": "2026-12-30T16:00:13.000Z",
-          "endTime": "2026-12-30T16:29:13.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 50
-        },
-        {
-          "label": "GTD",
-          "status": "ENDED",
-          "startTime": "2026-12-30T16:29:13.000Z",
-          "endTime": "2026-12-30T17:30:13.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "FCFS",
-          "status": "ENDED",
-          "startTime": "2026-12-30T17:30:13.000Z",
-          "endTime": "2026-12-30T19:30:13.000Z",
-          "isFree": false,
-          "priceUsd": 0.403,
-          "priceToken": 0.000255,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 2
-        },
-        {
-          "label": "Public sale",
-          "status": "ENDED",
-          "startTime": "2026-12-30T19:30:13.000Z",
-          "endTime": "2027-01-01T19:30:13.000Z",
-          "isFree": false,
-          "priceUsd": 0.403,
-          "priceToken": 0.000255,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 10
-        }
-      ],
-      "twitterUsername": "Axolotlrhd",
-      "discordUrl": null,
-      "externalUrl": "https://axolotlnft.xyz/",
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": true
-    },
-    {
-      "slug": "teste20-5907807",
-      "name": "teste20",
-      "description": "",
-      "imageUrl": "https://i2c.seadn.io/collection/teste20-5907807/image_type_logo/03624688c49c8721f5337a42b1acc5/e503624688c49c8721f5337a42b1acc5.jpeg",
-      "openseaUrl": "https://opensea.io/collection/teste20-5907807/overview",
-      "contractAddress": "0x4fe7de25931b1bd0e18a8b6fb4c0b24cefdf2485",
-      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0x4fe7de25931b1bd0e18a8b6fb4c0b24cefdf2485",
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "SOLD_OUT",
-      "isSoldOut": true,
-      "itemsMinted": 30,
-      "maxSupply": 30,
-      "remainingSupply": 0,
-      "mintPercent": 100.0,
-      "hasFree": true,
-      "isPublicFree": true,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "gtd",
-          "status": "ENDED",
-          "startTime": "2026-12-30T18:06:22.000Z",
-          "endTime": "2026-12-30T18:07:22.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "fcfs",
-          "status": "ENDED",
-          "startTime": "2026-12-30T18:07:22.000Z",
-          "endTime": "2026-12-30T18:08:22.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "Public sale",
-          "status": "ENDED",
-          "startTime": "2026-12-30T18:08:22.000Z",
-          "endTime": "2027-01-01T18:08:22.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        }
-      ],
-      "twitterUsername": null,
-      "discordUrl": null,
-      "externalUrl": null,
-      "telegramUrl": null,
-      "isVerified": false,
-      "hasSocial": false
-    },
-    {
-      "slug": "facetsart",
-      "name": "Facets",
-      "description": "FACETS is an art collection of 2,222 pieces built on seven distinct personas from the web3 space, each with its own story and characteristics. Fully on-chain and animated, drawn in Solidity as pixel blocks on a 35x35 grid.\n\nIt carries two mechanics: Burn to Forge, and The Turn, which shares royalties with holders. Every piece also turns toward the wallet holding it and is redrawn when it changes hands, and each one carries a name from a book of 832, written by hand.",
-      "imageUrl": "https://i2c.seadn.io/collection/facetsart/image_type_logo/4b8d659d14715447c8d68ce2b0c993/864b8d659d14715447c8d68ce2b0c993.png",
-      "openseaUrl": "https://opensea.io/collection/facetsart/overview",
-      "contractAddress": null,
-      "blockscoutUrl": null,
-      "chain": "Robinhood Chain",
-      "chainIdentifier": "robinhood",
-      "overallStatus": "SOLD_OUT",
-      "isSoldOut": true,
-      "itemsMinted": 2222,
-      "maxSupply": 2222,
-      "remainingSupply": 0,
-      "mintPercent": 100.0,
-      "hasFree": true,
-      "isPublicFree": false,
-      "earliestUpcoming": null,
-      "stages": [
-        {
-          "label": "Artist (Team) Stage",
-          "status": "ENDED",
-          "startTime": "2026-09-16T13:00:00.000Z",
-          "endTime": "2026-09-16T15:00:00.000Z",
-          "isFree": true,
-          "priceUsd": 0.0,
-          "priceToken": 0.0,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 569
-        },
-        {
-          "label": "Holders Stage (Gruffters, Phigures, Pulverulents, School of Art, 6529 Meme Card 'WORTHLESS' and 1/1)",
-          "status": "ENDED",
-          "startTime": "2026-09-16T15:00:00.000Z",
-          "endTime": "2026-09-16T16:30:00.000Z",
-          "isFree": false,
-          "priceUsd": 10.912,
-          "priceToken": 0.0069,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 32
-        },
-        {
-          "label": "GTD Collaborations & Raffles Stage",
-          "status": "ENDED",
-          "startTime": "2026-09-16T16:30:00.000Z",
-          "endTime": "2026-09-16T18:00:00.000Z",
-          "isFree": false,
-          "priceUsd": 10.912,
-          "priceToken": 0.0069,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "FCFS Stage",
-          "status": "ENDED",
-          "startTime": "2026-09-16T18:00:00.000Z",
-          "endTime": "2026-09-16T19:30:00.000Z",
-          "isFree": false,
-          "priceUsd": 10.912,
-          "priceToken": 0.0069,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 1
-        },
-        {
-          "label": "Public Stage",
-          "status": "ENDED",
-          "startTime": "2026-09-16T19:30:00.000Z",
-          "endTime": "2026-09-30T00:35:47.000Z",
-          "isFree": false,
-          "priceUsd": 2.689,
-          "priceToken": 0.0017,
-          "tokenSymbol": "ETH",
-          "maxPerWallet": 69
-        }
-      ],
-      "twitterUsername": "facetsart",
-      "discordUrl": null,
-      "externalUrl": null,
-      "telegramUrl": null,
-      "isVerified": true,
-      "hasSocial": true
-    },
-    {
       "slug": "rare-friends-genesis",
       "name": "Rare Friends Genesis",
       "description": "",
@@ -6758,6 +6442,150 @@
       "twitterUsername": "RareFriendsNFT",
       "discordUrl": null,
       "externalUrl": "https://rarefriends.com/",
+      "telegramUrl": null,
+      "isVerified": true,
+      "hasSocial": true
+    },
+    {
+      "slug": "takaistreet-rh",
+      "name": "Takai Street",
+      "description": "",
+      "imageUrl": "https://i2c.seadn.io/collection/takai-street-697587684/image_type_logo/5aee3a1462a5926b7d393dbfa1e93c/5b5aee3a1462a5926b7d393dbfa1e93c.png",
+      "openseaUrl": "https://opensea.io/collection/takaistreet-rh/overview",
+      "contractAddress": "0xfb54d37e45ef26b229c2fa1b9c3324780e9ca8ae",
+      "blockscoutUrl": "https://robinhoodchain.blockscout.com/address/0xfb54d37e45ef26b229c2fa1b9c3324780e9ca8ae",
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "SOLD_OUT",
+      "isSoldOut": true,
+      "itemsMinted": 634,
+      "maxSupply": 634,
+      "remainingSupply": 0,
+      "mintPercent": 100.0,
+      "hasFree": true,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Team reserve",
+          "status": "ENDED",
+          "startTime": "2026-12-30T17:00:00.000Z",
+          "endTime": "2026-12-30T17:30:00.000Z",
+          "isFree": true,
+          "priceUsd": 0.0,
+          "priceToken": 0.0,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 10
+        },
+        {
+          "label": "Allowlist",
+          "status": "ENDED",
+          "startTime": "2026-12-30T17:30:00.000Z",
+          "endTime": "2026-12-30T18:00:00.000Z",
+          "isFree": false,
+          "priceUsd": 0.888,
+          "priceToken": 0.00054,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 2
+        },
+        {
+          "label": "Public sale",
+          "status": "ENDED",
+          "startTime": "2026-12-30T18:00:00.000Z",
+          "endTime": "2027-08-21T17:59:00.000Z",
+          "isFree": false,
+          "priceUsd": 1.552,
+          "priceToken": 0.00094444,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 30
+        }
+      ],
+      "twitterUsername": null,
+      "discordUrl": null,
+      "externalUrl": null,
+      "telegramUrl": null,
+      "isVerified": false,
+      "hasSocial": false
+    },
+    {
+      "slug": "facetsart",
+      "name": "Facets",
+      "description": "FACETS is an art collection of 2,222 pieces built on seven distinct personas from the web3 space, each with its own story and characteristics. Fully on-chain and animated, drawn in Solidity as pixel blocks on a 35x35 grid.\n\nIt carries two mechanics: Burn to Forge, and The Turn, which shares royalties with holders. Every piece also turns toward the wallet holding it and is redrawn when it changes hands, and each one carries a name from a book of 832, written by hand.",
+      "imageUrl": "https://i2c.seadn.io/collection/facetsart/image_type_logo/4b8d659d14715447c8d68ce2b0c993/864b8d659d14715447c8d68ce2b0c993.png",
+      "openseaUrl": "https://opensea.io/collection/facetsart/overview",
+      "contractAddress": null,
+      "blockscoutUrl": null,
+      "chain": "Robinhood Chain",
+      "chainIdentifier": "robinhood",
+      "overallStatus": "SOLD_OUT",
+      "isSoldOut": true,
+      "itemsMinted": 2222,
+      "maxSupply": 2222,
+      "remainingSupply": 0,
+      "mintPercent": 100.0,
+      "hasFree": true,
+      "isPublicFree": false,
+      "earliestUpcoming": null,
+      "stages": [
+        {
+          "label": "Artist (Team) Stage",
+          "status": "ENDED",
+          "startTime": "2026-09-16T13:00:00.000Z",
+          "endTime": "2026-09-16T15:00:00.000Z",
+          "isFree": true,
+          "priceUsd": 0.0,
+          "priceToken": 0.0,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 569
+        },
+        {
+          "label": "Holders Stage (Gruffters, Phigures, Pulverulents, School of Art, 6529 Meme Card 'WORTHLESS' and 1/1)",
+          "status": "ENDED",
+          "startTime": "2026-09-16T15:00:00.000Z",
+          "endTime": "2026-09-16T16:30:00.000Z",
+          "isFree": false,
+          "priceUsd": 11.336,
+          "priceToken": 0.0069,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 32
+        },
+        {
+          "label": "GTD Collaborations & Raffles Stage",
+          "status": "ENDED",
+          "startTime": "2026-09-16T16:30:00.000Z",
+          "endTime": "2026-09-16T18:00:00.000Z",
+          "isFree": false,
+          "priceUsd": 11.336,
+          "priceToken": 0.0069,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 1
+        },
+        {
+          "label": "FCFS Stage",
+          "status": "ENDED",
+          "startTime": "2026-09-16T18:00:00.000Z",
+          "endTime": "2026-09-16T19:30:00.000Z",
+          "isFree": false,
+          "priceUsd": 11.336,
+          "priceToken": 0.0069,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 1
+        },
+        {
+          "label": "Public Stage",
+          "status": "ENDED",
+          "startTime": "2026-09-16T19:30:00.000Z",
+          "endTime": "2026-09-30T00:35:47.000Z",
+          "isFree": false,
+          "priceUsd": 2.793,
+          "priceToken": 0.0017,
+          "tokenSymbol": "ETH",
+          "maxPerWallet": 69
+        }
+      ],
+      "twitterUsername": "facetsart",
+      "discordUrl": null,
+      "externalUrl": null,
       "telegramUrl": null,
       "isVerified": true,
       "hasSocial": true
@@ -6860,7 +6688,7 @@
           "startTime": "2026-09-19T20:20:36.000Z",
           "endTime": "2026-10-29T20:20:36.000Z",
           "isFree": false,
-          "priceUsd": 0.054,
+          "priceUsd": 0.056,
           "priceToken": 3.4103956437879e-05,
           "tokenSymbol": "ETH",
           "maxPerWallet": 25
@@ -6874,5 +6702,5 @@
       "hasSocial": false
     }
   ],
-  "last_scanned_block": 150118800
+  "last_scanned_block": 150247951
 }
