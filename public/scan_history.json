@@ -1,82 +1,5 @@
 [
   {
-    "at": "2026-10-17T21:35:17.677617+00:00",
-    "slug": "the-crayons",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T21:35:17.677617+00:00",
-    "slug": "rekt-tradooor",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T21:35:17.677617+00:00",
-    "slug": "cannacats",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T21:35:17.677617+00:00",
-    "slug": "stray-cars",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T21:35:17.677617+00:00",
-    "slug": "facetsart",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T21:35:17.677617+00:00",
-    "slug": "gta6-fan-collection",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "blackout-district-fuses",
-    "type": "minted",
-    "from": 714,
-    "value": 942
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "zkskulls-rh",
-    "type": "status",
-    "from": "UPCOMING",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "zkskulls-rh",
-    "type": "minted",
-    "from": 0,
-    "value": 86
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "zkskulls-rh",
-    "type": "price",
-    "from": null,
-    "value": 5e-05
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "vault-street-rh",
-    "type": "minted",
-    "from": 202,
-    "value": 919
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "0x2da9bf889da3bfdff558b09a91dacd7eb93a7695",
-    "type": "discovered",
-    "value": "UPCOMING"
-  },
-  {
     "at": "2026-10-17T22:01:28.108863+00:00",
     "slug": "internetmonkes",
     "type": "discovered",
@@ -32366,5 +32289,89 @@
     "slug": "vibe-coders-genesis",
     "type": "discovered",
     "value": "ENDED"
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "moody-panther-gang",
+    "type": "minted",
+    "from": 2722,
+    "value": 2726
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "meow-co-v2",
+    "type": "minted",
+    "from": 1500,
+    "value": 1709
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "society-street-cats",
+    "type": "minted",
+    "from": 3133,
+    "value": 4143
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "ztradox",
+    "type": "minted",
+    "from": 315,
+    "value": 360
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "emberfolk-rh",
+    "type": "minted",
+    "from": 889,
+    "value": 890
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "finonauts",
+    "type": "minted",
+    "from": 591,
+    "value": 596
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "yoodles-pets",
+    "type": "minted",
+    "from": 822,
+    "value": 828
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "sleepless-stone",
+    "type": "status",
+    "from": "LIVE",
+    "value": "SOLD_OUT"
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "sleepless-stone",
+    "type": "minted",
+    "from": 1,
+    "value": 1111
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "sleepless-stone",
+    "type": "price",
+    "from": 0.0,
+    "value": null
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "power-of-muse-822779454",
+    "type": "status",
+    "from": "UPCOMING",
+    "value": "SOLD_OUT"
+  },
+  {
+    "at": "2027-01-01T17:20:07.685659+00:00",
+    "slug": "power-of-muse-822779454",
+    "type": "minted",
+    "from": 0,
+    "value": 4444
   }
 ]
