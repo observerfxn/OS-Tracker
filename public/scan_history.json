@@ -1,37 +1,6 @@
 [
   {
     "at": "2026-10-17T20:35:51.628178+00:00",
-    "slug": "yieldvillage",
-    "type": "price",
-    "from": 0.00033,
-    "value": null
-  },
-  {
-    "at": "2026-10-17T20:35:51.628178+00:00",
-    "slug": "py0py0py0py0",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T20:35:51.628178+00:00",
-    "slug": "the-1000-pass",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T20:35:51.628178+00:00",
-    "slug": "yield-farm",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T20:35:51.628178+00:00",
-    "slug": "hootangclan",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T20:35:51.628178+00:00",
     "slug": "hoons-431036209",
     "type": "status",
     "from": "LIVE",
@@ -32367,5 +32336,40 @@
     "type": "price",
     "from": 3.5e-05,
     "value": null
+  },
+  {
+    "at": "2027-01-01T01:22:21.745881+00:00",
+    "slug": "dooodle-43128865",
+    "type": "price",
+    "from": 0.0,
+    "value": 0.004
+  },
+  {
+    "at": "2027-01-01T01:22:21.745881+00:00",
+    "slug": "sane-lads-377882945",
+    "type": "price",
+    "from": 0.0,
+    "value": 0.0009
+  },
+  {
+    "at": "2027-01-01T01:22:21.745881+00:00",
+    "slug": "meow-co-v2",
+    "type": "minted",
+    "from": 1244,
+    "value": 1298
+  },
+  {
+    "at": "2027-01-01T01:22:21.745881+00:00",
+    "slug": "yoodles-pets",
+    "type": "minted",
+    "from": 788,
+    "value": 800
+  },
+  {
+    "at": "2027-01-01T01:22:21.745881+00:00",
+    "slug": "finonauts",
+    "type": "minted",
+    "from": 556,
+    "value": 581
   }
 ]
