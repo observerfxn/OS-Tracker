@@ -1,46 +1,5 @@
 [
   {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "whatchimp",
-    "type": "minted",
-    "from": 2936,
-    "value": 3000
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "whatchimp",
-    "type": "price",
-    "from": 0.0,
-    "value": null
-  },
-  {
-    "at": "2026-10-17T22:33:34.439249+00:00",
-    "slug": "vaelorn-629",
-    "type": "discovered",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T22:33:34.439249+00:00",
-    "slug": "0x2da9bf889da3bfdff558b09a91dacd7eb93a7695",
-    "type": "status",
-    "from": "UPCOMING",
-    "value": "LIVE"
-  },
-  {
-    "at": "2026-10-17T22:33:34.439249+00:00",
-    "slug": "0x2da9bf889da3bfdff558b09a91dacd7eb93a7695",
-    "type": "minted",
-    "from": 0,
-    "value": 402
-  },
-  {
-    "at": "2026-10-17T22:33:34.439249+00:00",
-    "slug": "0x2da9bf889da3bfdff558b09a91dacd7eb93a7695",
-    "type": "price",
-    "from": null,
-    "value": 0.0
-  },
-  {
     "at": "2026-10-17T22:33:34.439249+00:00",
     "slug": "zkskulls-robin",
     "type": "discovered",
@@ -32380,5 +32339,47 @@
     "type": "minted",
     "from": 833,
     "value": 851
+  },
+  {
+    "at": "2027-01-02T10:49:48.204538+00:00",
+    "slug": "meow-co-v2",
+    "type": "minted",
+    "from": 1859,
+    "value": 1946
+  },
+  {
+    "at": "2027-01-02T10:49:48.204538+00:00",
+    "slug": "society-street-cats",
+    "type": "minted",
+    "from": 4267,
+    "value": 4306
+  },
+  {
+    "at": "2027-01-02T10:49:48.204538+00:00",
+    "slug": "finonauts",
+    "type": "minted",
+    "from": 610,
+    "value": 612
+  },
+  {
+    "at": "2027-01-02T10:49:48.204538+00:00",
+    "slug": "yoodles-pets",
+    "type": "status",
+    "from": "LIVE",
+    "value": "SOLD_OUT"
+  },
+  {
+    "at": "2027-01-02T10:49:48.204538+00:00",
+    "slug": "yoodles-pets",
+    "type": "minted",
+    "from": 851,
+    "value": 888
+  },
+  {
+    "at": "2027-01-02T10:49:48.204538+00:00",
+    "slug": "yoodles-pets",
+    "type": "price",
+    "from": 0.004,
+    "value": null
   }
 ]
