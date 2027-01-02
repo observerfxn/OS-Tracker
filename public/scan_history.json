@@ -1,25 +1,6 @@
 [
   {
     "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "zombegotchi",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "jeanphil-nft",
-    "type": "discovered",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
-    "slug": "whatchimp",
-    "type": "status",
-    "from": "LIVE",
-    "value": "SOLD_OUT"
-  },
-  {
-    "at": "2026-10-17T22:01:28.108863+00:00",
     "slug": "whatchimp",
     "type": "minted",
     "from": 2936,
@@ -32378,5 +32359,26 @@
     "type": "minted",
     "from": 828,
     "value": 833
+  },
+  {
+    "at": "2027-01-02T03:25:32.430378+00:00",
+    "slug": "meow-co-v2",
+    "type": "minted",
+    "from": 1799,
+    "value": 1859
+  },
+  {
+    "at": "2027-01-02T03:25:32.430378+00:00",
+    "slug": "finonauts",
+    "type": "minted",
+    "from": 600,
+    "value": 610
+  },
+  {
+    "at": "2027-01-02T03:25:32.430378+00:00",
+    "slug": "yoodles-pets",
+    "type": "minted",
+    "from": 833,
+    "value": 851
   }
 ]
